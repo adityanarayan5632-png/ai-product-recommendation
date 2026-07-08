@@ -37,7 +37,7 @@ export const products = [
     brand: "Apple",
     description: "M2 Chip • 13.6-inch Retina • Lightweight",
     image:
-      "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&auto=format&fit=crop&q=80",
   },
   {
     id: 5,
